@@ -42,6 +42,17 @@ Build a complete, modern, production-quality official website for Srikanteshwara
 - P2: Add analytics, richer gallery filtering, and a real campus map embed after official details are supplied.
 
 ## Next tasks
-1. Provide official school content and approved media.
-2. Confirm the Gemini API key is active for the selected Gemini model.
-3. Add the content management workflow once update frequency and staff roles are known.
+1. Add official text: Principal name & message, faculty names/qualifications, address, phone, email, academic year, notices/events, documents.
+2. Provide missing image categories (campus buildings, classrooms, labs, library, events) — folders 04_Campus, 05_Facilities, 07_Events, 09_Documents were empty in the asset ZIP.
+3. Chatbot: replace failing Gemini `/api/chat` with ChatGPT (OpenAI via Emergent LLM key) — still pending from prior fork.
+4. Add the content management workflow once update frequency and staff roles are known.
+
+## Changelog
+- 2026-06: Integrated official Srikanteshwara School assets (12 images from client ZIP; ZIP labelled "15" but contained 12). Stored web-optimized copies in `frontend/public/school/`.
+  - Logo (transparent PNG, checkerboard removed) in header + footer.
+  - Hero = campus yoga photo; home "Learning in action" feature = science exhibition.
+  - Principal photo added to home quote band + new "From the Principal" block on About page.
+  - New Faculty grid on About page (4 real headshots; names/qualifications kept as placeholders — none supplied).
+  - New Gallery section on Events/Gallery page (6 real photos: drill, yoga, sports felicitation, sports team, science exhibition, sports meet) with descriptive captions.
+  - FacilityGrid relabeled to real categories with available photos (Science & exhibitions, Sports & athletics, Yoga & wellness).
+  - No names/achievements/dates invented; placeholders preserved where official info/assets unavailable.
