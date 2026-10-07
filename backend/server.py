@@ -8,6 +8,7 @@ from pathlib import Path
 from pydantic import BaseModel, Field, ConfigDict
 from typing import List, Optional
 import uuid
+import asyncio
 from google import genai
 from datetime import datetime, timezone
 
@@ -75,7 +76,10 @@ async def chat(input: ChatRequest):
                   "Use only the placeholder context below, never invent official facts, and clearly say when information is pending. "
                   "Keep answers concise and helpful. Placeholder context: address, phone, email, principal, fees, dates, staff, "
                   "facilities and admissions details are not yet provided. User question: " + input.message)
-        response = await client.aio.models.generate_content(model="gemini-2.5-flash", contents=prompt)
+        response = await asyncio.wait_for(
+            client.aio.models.generate_content(model="gemini-3.8-flash", contents=prompt),
+            timeout=15,
+        )
         reply = response.text or "I’m sorry, I could not answer that right now."
         await db.chat_messages.insert_one({"role": "user", "message": input.message, "reply": reply, "created_at": datetime.now(timezone.utc).isoformat()})
         return {"reply": reply}

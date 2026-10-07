@@ -29,7 +29,7 @@ Build a complete, modern, production-quality official website for Srikanteshwara
 - Replaced starter screen with a complete branded school website shell and responsive home page.
 - Added routed pages for About, Academics, Admissions, Campus Life, Events, Gallery, Notices, Downloads, Careers, and Contact.
 - Added admissions form, MongoDB persistence endpoint, placeholder document download states, navigation, footer, social links, enquiry messaging, and animated chatbot panel.
-- Added server-side Gemini endpoint with secure environment variable usage and safe placeholder school context.
+- Added server-side Gemini endpoint with secure environment variable usage, safe placeholder school context, current model configuration, and bounded upstream timeout.
 - Added SEO metadata, sitemap, robots configuration, and responsive mobile navigation.
 - Verified production frontend build, API health, enquiry persistence flow, homepage rendering, chatbot UI, and mobile menu in browser.
 
@@ -38,7 +38,7 @@ Build a complete, modern, production-quality official website for Srikanteshwara
 - P0: Replace temporary images with approved campus, faculty, facilities, activity, and event media.
 - P1: Add admin/editor workflow for notices, events, gallery items, and downloads.
 - P1: Add official downloadable PDFs and connect event/gallery data to MongoDB.
-- P1: Validate and replace the supplied Gemini credential so live assistant answers work.
+- P1: Validate the supplied Gemini credential/API availability so live assistant answers work.
 - P2: Add analytics, richer gallery filtering, and a real campus map embed after official details are supplied.
 
 ## Next tasks
