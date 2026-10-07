@@ -48,6 +48,11 @@ Build a complete, modern, production-quality official website for Srikanteshwara
 4. Add the content management workflow once update frequency and staff roles are known.
 
 ## Changelog
+- 2026-06: Enquiry/Admissions form now emails submissions (name, email, grade, message) to srikanteshwaravidyasamsthe66@gmail.com via Emergent-managed Resend proxy (integrations.emergentagent.com). Reply-To = visitor's email. No MongoDB used for enquiries. Backend: `send_email` + `_assert_safe_email` guardrail gate in server.py; env keys EMERGENT_EMAIL_KEY, EMAIL_FROM_NAME="Srikanteshwara School", ENQUIRY_RECIPIENT_EMAIL. Verified by testing_agent (iteration_2.json, 100% backend+frontend).
+- Image storage note: all school images are LOCAL project assets in /app/frontend/public/school/ served at /school/*. Not Emergent storage, not external URLs, not MongoDB.
+- Known (out of scope): /api/chat uses Gemini model name "gemini-3.8-flash" which fails (502); chatbot→ChatGPT migration still pending.
+
+## Changelog (earlier)
 - 2026-06: Integrated official Srikanteshwara School assets (12 images from client ZIP; ZIP labelled "15" but contained 12). Stored web-optimized copies in `frontend/public/school/`.
   - Logo (transparent PNG, checkerboard removed) in header + footer.
   - Hero = campus yoga photo; home "Learning in action" feature = science exhibition.
