@@ -47,8 +47,7 @@ Build a complete, modern, production-quality official website for Srikanteshwara
 3. Chatbot: replace failing Gemini `/api/chat` with ChatGPT (OpenAI via Emergent LLM key) — still pending from prior fork.
 4. Add the content management workflow once update frequency and staff roles are known.
 
-## Changelog
-- 2026-06: Enquiry/Admissions form now emails submissions (name, email, grade, message) to srikanteshwaravidyasamsthe66@gmail.com via Emergent-managed Resend proxy (integrations.emergentagent.com). Reply-To = visitor's email. No MongoDB used for enquiries. Backend: `send_email` + `_assert_safe_email` guardrail gate in server.py; env keys EMERGENT_EMAIL_KEY, EMAIL_FROM_NAME="Srikanteshwara School", ENQUIRY_RECIPIENT_EMAIL. Verified by testing_agent (iteration_2.json, 100% backend+frontend).
+## Next tasks submissions (name, email, grade, message) to srikanteshwaravidyasamsthe66@gmail.com via Emergent-managed Resend proxy (integrations.emergentagent.com). Reply-To = visitor's email. No MongoDB used for enquiries. Backend: `send_email` + `_assert_safe_email` guardrail gate in server.py; env keys EMERGENT_EMAIL_KEY, EMAIL_FROM_NAME="Srikanteshwara School", ENQUIRY_RECIPIENT_EMAIL. Verified by testing_agent (iteration_2.json, 100% backend+frontend).
 - Image storage note: all school images are LOCAL project assets in /app/frontend/public/school/ served at /school/*. Not Emergent storage, not external URLs, not MongoDB.
 - Known (out of scope): /api/chat uses Gemini model name "gemini-3.8-flash" which fails (502); chatbot→ChatGPT migration still pending.
 

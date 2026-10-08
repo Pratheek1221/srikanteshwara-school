@@ -15,6 +15,7 @@
 .principal-name{color:var(--orange);font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-top:22px}
 .faculty-block{margin-top:10px}
 .faculty-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+.founders-grid{grid-template-columns:repeat(2,1fr);max-width:620px}
 .faculty-card{background:#fff;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
 .faculty-card:hover{transform:translateY(-4px);box-shadow:0 16px 35px rgba(16,38,59,.12)}
 .faculty-card img{width:100%;aspect-ratio:.82;object-fit:cover;object-position:top;display:block}
